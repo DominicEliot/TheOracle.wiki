@@ -10,6 +10,6 @@ Yes and no. It really depends on what you're trying to add. If it fits in the ex
 2. Build using dotnet build or visual studio
 3. Get a bot token from the discord developer site
 4. Make a file in your bot's bin folder called token.json
-5. Set the file's take like the following:
+5. Set the file's text like the following:
 `{"DiscordToken":"PASTE_YOUR_TOKEN_HERE"}`
 
